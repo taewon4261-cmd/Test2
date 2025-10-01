@@ -1,0 +1,14 @@
+C:\Users\kimju\C#World\CSarpApp\bin\Debug\net8.0\CSarpApp.exe
+C:\Users\kimju\C#World\CSarpApp\bin\Debug\net8.0\CSarpApp.deps.json
+C:\Users\kimju\C#World\CSarpApp\bin\Debug\net8.0\CSarpApp.runtimeconfig.json
+C:\Users\kimju\C#World\CSarpApp\bin\Debug\net8.0\CSarpApp.dll
+C:\Users\kimju\C#World\CSarpApp\bin\Debug\net8.0\CSarpApp.pdb
+C:\Users\kimju\C#World\CSarpApp\obj\Debug\net8.0\CSarpApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kimju\C#World\CSarpApp\obj\Debug\net8.0\CSarpApp.AssemblyInfoInputs.cache
+C:\Users\kimju\C#World\CSarpApp\obj\Debug\net8.0\CSarpApp.AssemblyInfo.cs
+C:\Users\kimju\C#World\CSarpApp\obj\Debug\net8.0\CSarpApp.csproj.CoreCompileInputs.cache
+C:\Users\kimju\C#World\CSarpApp\obj\Debug\net8.0\CSarpApp.dll
+C:\Users\kimju\C#World\CSarpApp\obj\Debug\net8.0\refint\CSarpApp.dll
+C:\Users\kimju\C#World\CSarpApp\obj\Debug\net8.0\CSarpApp.pdb
+C:\Users\kimju\C#World\CSarpApp\obj\Debug\net8.0\CSarpApp.genruntimeconfig.cache
+C:\Users\kimju\C#World\CSarpApp\obj\Debug\net8.0\ref\CSarpApp.dll
